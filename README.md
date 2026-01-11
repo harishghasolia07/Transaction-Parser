@@ -172,22 +172,6 @@ This will run all Jest tests including:
 - API integration tests
 - Data isolation tests
 
-## 👥 Test Users
-
-After setup, you can create test users through the registration page or use these pre-created credentials (if you seed the database):
-
-**User 1:**
-- Email: user1@test.com
-- Password: password123
-- Organization: User1's Organization
-
-**User 2:**
-- Email: user2@test.com
-- Password: password123
-- Organization: User2's Organization
-
-Each user is isolated to their own organization and cannot access other users' transactions.
-
 ## 🔐 Authentication & Multi-Tenancy Approach
 
 ### Better Auth Integration
